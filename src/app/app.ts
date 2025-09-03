@@ -1,11 +1,12 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import {WidgetComponent} from './widget/widget';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.scss'
+  imports: [WidgetComponent],
+  template: `
+    <app-widget></app-widget>
+  `,
 })
 export class App {
   protected readonly title = signal('content-projection');
